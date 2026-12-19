@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="232" viewBox="0 0 840 232" role="img" aria-labelledby="name description">
+  <title id="name">Garden temperature checker</title>
+  <desc id="description">Four examples from python_02. The checker accepts 25 degrees, rejects abc as text, 100 as too hot and minus 50 as too cold.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#113189"/><stop offset=".39" stop-color="#555abc"/><stop offset=".72" stop-color="#ff8573"/><stop offset="1" stop-color="#ffd786"/>
+    </linearGradient>
+    <linearGradient id="night">
+      <stop stop-color="#101b33"/><stop offset=".43" stop-color="#101b33"/><stop offset=".72" stop-color="#101b33" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="840" height="232" rx="14"/></clipPath>
+    <path id="star" d="M-1-5h2v4h4v2H1v4h-2V1h-4v-2h4z" fill="#fff9cd"/>
+    <g id="fruit">
+      <path d="M-3-3H2V-2H4V0H5V3H4V5H2V6H-2V5H-4V3H-5V0H-4V-2H-3Z" fill="#521f36"/>
+      <path d="M-2-2H2V-1H3V0H4V3H3V4H2V5H-2V4H-3V3H-4V0H-3V-1H-2Z" fill="#d53d40"/>
+      <path d="M-2-2H1V-1H2V0H3V3H1V4H-2V3H-3V2H-4V0H-3V-1H-2Z" fill="#ff6843"/>
+      <path d="M-3 0h2v1h-1v1h-1z" fill="#ffcc7c"/>
+      <path d="M-3-3h2v-2h2v2h2v1H1v1h-2v-1h-2z" fill="#327448"/>
+      <path d="M-3-3h3v1h-3z" fill="#c6e865"/>
+    </g>
+    <g id="leaf">
+      <path d="M0 0v-3h2v-2h2v-2h5v-1h6v4h-1v3h-2v2H8v1H4V1H2V0Z" fill="#0c3644"/>
+      <path d="M1 0v-3h2v-2h2v-1h4v-1h6v2h-2v3h-2v2H7v1H4V0Z" fill="#23865a"/>
+      <path d="M1 0v-3h2v-2h2v-1h4v-1h6v1h-3v1h-2v1H7v1H5v1H3v2Z" fill="#7bc94d"/>
+      <path d="M3-4v-1h2v-1h4v-1h6v1h-5v1H6v1Z" fill="#d8eb71"/>
+    </g>
+  </defs>
+  <style>
+    text {font-family: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace}
+    .value {font-weight:700;font-size:66px;fill:#fff6e6}
+    .note {font-weight:600;font-size:30px}
+    .sample {opacity:0}
+    .first {opacity:1}
+    @media (prefers-reduced-motion:no-preference) {
+      .sample {animation:read 16s steps(1,end) infinite}
+      .second {animation-delay:-12s}
+      .third {animation-delay:-8s}
+      .fourth {animation-delay:-4s}
+      .shine {animation:sparkle 3s steps(3) infinite}
+      .blink {animation:flash 1.4s steps(1,end) infinite}
+      .bud {animation:sway 4s steps(2) infinite}
+    }
+    @keyframes read {0% {opacity:1} 25%,100% {opacity:0}}
+    @keyframes sparkle {0%,100% {opacity:.25} 50% {opacity:1}}
+    @keyframes flash {0%,80% {opacity:1} 81%,100% {opacity:0}}
+    @keyframes sway {0%,100% {transform:translateY(0)} 50% {transform:translateY(1px)}}
+  </style>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h840v232H0z"/>
+    <g shape-rendering="crispEdges">
+      <g fill="#f3a5b0">
+        <path d="M706 82h32v-5h21v-6h13v-4h39v4h10v5h19v12H706zM510 104h28v-7h34v6h31v5h-93Z"/>
+        <path d="M811 117h29v11h-59v-4h30zM452 72h46v-6h33v5h21v4H452Z"/>
+      </g>
+      <path d="M739 88h50v4h-50zm74 12h27v4h-27zm-326-8h66v3h-66z" fill="#ffca98"/>
+      <path d="M751 169v-13h4v-10h8v-6h9v-4h20v4h9v6h7v10h5v13z" fill="#ffe195"/>
+      <path d="M350 186v-32h216v-12h25v11h21v7h36v-14h28v10h32v10h34v-9h24v7h30v-9h13v-11h19v9H840v40H350z" fill="#814274"/>
+      <path d="M350 199v-22h146v-10h25v6h19v-14h28v17h58v-7h91v8h41v-5h17v9h33v-21H840v46H350z" fill="#3e3368"/>
+      <path d="M350 187h490v45H350z" fill="#1e1e3c"/>
+      <path d="M350 187h490v6H350z" fill="#ee9563"/>
+      <path d="M350 193h490v8H350zM350 203h490v10H350z" fill="#82414c"/>
+      <path d="M574 198h17v-2h35v2h-19v2h-33zm194-3h54v3h-54zm-13 12h29v3h-29zm-229 0h48v3h-48z" fill="#b3594e"/>
+      <path d="M649 200h85v-3h35v3h21v4h-27v3H649z" fill="#442642"/>
+      <path fill="#fffbea" d="M544 21h3v3h-3zm41 35h3v3h-3zm213-24h3v3h-3zm-61 24h3v3h-3zM516 40h3v3h-3zm250-16h3v3h-3z"/>
+      <use href="#star" x="606" y="23" class="shine"/><use href="#star" x="764" y="46" class="shine" style="animation-delay:-1s"/>
+      <use href="#star" x="560" y="75" class="shine" style="animation-delay:-2s"/>
+      <g transform="translate(674 143) scale(3.7)">
+        <path d="M-2 2v-11h-2v-4h-1v-8h2v-4h1v-5h2v6h-1v4h-2v5h2v4h1V2z" fill="#204039"/>
+        <path d="M-1 0v-10h-2v-6h-1v-5h1v-3h1v-3h1v4h-1v4h-1v3h1v2h1v4h1V0Z" fill="#83b94a"/>
+        <path d="M-4-18h-6v-2h-3v4h-1v-6h6v2h4zM-1-9h6v-4h4v-4h2v6H7v4h-8zM-1-24h5v-3h3v2H6v3h-7z" fill="#204039"/>
+        <path d="M-4-19h-5v-2h-5v-1h6v2h4zm3 10h6v-4h4v-3h1v4H6v4h-7z" fill="#92ce51"/>
+        <g class="bud">
+          <use href="#leaf" transform="translate(-1 -27) scale(-.84 .85)"/>
+          <use href="#leaf" transform="translate(0 -27) scale(.71 .88)"/>
+        </g>
+        <use href="#leaf" transform="translate(-6 -21) scale(-.87 .67)"/>
+        <use href="#leaf" transform="translate(5 -12) scale(1.05 1.03)"/>
+        <use href="#leaf" transform="translate(-1 -5) scale(-.96 .93)"/>
+        <use href="#leaf" transform="translate(0 -3) scale(.87 .68)"/>
+        <use href="#fruit" transform="translate(-14 -15)"/>
+        <use href="#fruit" transform="translate(6 -21) scale(.85)"/>
+        <use href="#fruit" transform="translate(12 -10) scale(1.08)"/>
+        <path d="M-13 0h26v5h-2v4h-1v4H9v3H-9v-3h-1V9h-1V5h-2Z" fill="#411e39"/>
+        <path d="M-12 1h24v3h-24zm2 5h20v3H9v3H8v3H-8v-3h-1V9h-1Z" fill="#b0453a"/>
+        <path d="M-12 1H5v3h-17zm2 5H4v5H3v4H-8v-3h-1V9h-1Z" fill="#e67644"/>
+        <path d="M-12 1H8v1h-20zm3 6h2v3h-2zm1 3h2v3h-2z" fill="#ffc375"/>
+        <path d="M-10 5h20v2h-20z" fill="#94343d"/>
+      </g>
+    </g>
+    <path fill="url(#night)" d="M0 0h840v232H0z"/>
+    <path d="M36 32l10 9-10 9m15 0h14" fill="none" stroke="#84eac5" stroke-width="4"/>
+    <text x="81" y="50" font-size="24" font-weight="bold" letter-spacing="2" fill="#9be6d4">GARDEN CHECK</text>
+    <g class="sample first">
+      <text class="value" x="32" y="131">25°C</text>
+      <text class="note" x="35" y="188" fill="#98ecb2">Within range</text>
+      <path class="blink" d="M209 128h34v6h-34z" fill="#98ecb2"/>
+    </g>
+    <g class="sample second">
+      <text class="value" x="32" y="131">abc</text>
+      <text class="note" x="35" y="188" fill="#ffca90">Not a number</text>
+      <path class="blink" d="M169 128h34v6h-34z" fill="#ffca90"/>
+    </g>
+    <g class="sample third">
+      <text class="value" x="32" y="131">100°C</text>
+      <text class="note" x="35" y="188" fill="#ff9b83">Too hot</text>
+      <path class="blink" d="M249 128h34v6h-34z" fill="#ff9b83"/>
+    </g>
+    <g class="sample fourth">
+      <text class="value" x="32" y="131">−50°C</text>
+      <text class="note" x="35" y="188" fill="#9dd8ff">Too cold</text>
+      <path class="blink" d="M249 128h34v6h-34z" fill="#9dd8ff"/>
+    </g>
+  </g>
+</svg>

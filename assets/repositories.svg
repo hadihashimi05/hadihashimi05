@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="36" viewBox="0 0 154 36" role="img" aria-label="Repositories">
+  <rect x=".5" y=".5" width="153" height="35" rx="8" fill="#162443" stroke="#435780"/>
+  <path d="M14 13h5l2 2h7v10H14zM14 17h14" fill="none" stroke="#86e7c2" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="36" y="23" fill="#fff" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="700">Repositories</text>
+  <path d="M132 14h8v8m0-8-8 8" stroke="#86e7c2" stroke-width="1.8" fill="none"/>
+</svg>
